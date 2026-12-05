@@ -1,0 +1,125 @@
+/* General Style */
+body {
+    background-color: #F4F6FA;
+    font-family: Arial, sans-serif;
+    color: #172554;
+}
+
+/* Main Header */
+.main-header {
+    background-color: #172554;
+    color: white;
+    padding: 25px 0;
+    margin-bottom: 30px;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Main Sections */
+.main-card {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+}
+
+.btn-primary:hover {
+    background-color: #1E40AF;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #1D4ED8;
+    box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.15);
+}
+
+/* Mercy Button */
+.mercy-btn {
+    background-color: #0F766E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.mercy-btn:hover {
+    background-color: #115E59;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-card {
+        padding: 18px;
+    }
+}
+/* Section Titles */
+.main-card h3 {
+    color: #172554;
+    font-size: 21px;
+}
+
+/* Dashboard Numbers */
+.dashboard-card h2 {
+    color: #1D4ED8;
+    font-size: 30px;
+}
+
+/* Student Cards */
+#studentsList > div {
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+#studentsList > div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Student Names */
+#studentsList h5 {
+    color: #1D4ED8;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Mercy Report */
+#mercyReport {
+    background-color: #F0FDFA;
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #CCFBF1;
+}
+
+/* Error Box */
+#errorMessages {
+    border-radius: 10px;
+}
+
+/* Smooth Sections */
+.main-card,
+.dashboard-card {
+    transition: 0.3s ease;
+}
